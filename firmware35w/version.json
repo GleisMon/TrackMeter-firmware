@@ -1,7 +1,7 @@
 {
-  "version": "v0.91",
-  "md5": "4d64ae90185033ffbc3848d8d01a4f67",
-  "size": 1819712,
+  "version": "v0.92",
+  "md5": "8145cb0addfb105314e27f34335b0d41",
+  "size": 1820000,
   "url": "https://raw.githubusercontent.com/GleisMon/TrackMeter-firmware/main/firmware35w/TrackMeter35W.bin",
-  "notes": "TrackMeter35W v0.91 — ручка: тележка находится и без роутера"
+  "notes": "TrackMeter35W v0.92 — тестовая: работа без WiFi, окно поиска тележки сразу после включения"
 }
