@@ -1,7 +1,7 @@
 {
-  "version": "v0.9",
-  "md5": "553a63d49c6c6527d29e1360207f091e",
-  "size": 1819424,
+  "version": "v0.91",
+  "md5": "4d64ae90185033ffbc3848d8d01a4f67",
+  "size": 1819712,
   "url": "https://raw.githubusercontent.com/GleisMon/TrackMeter-firmware/main/firmware35w/TrackMeter35W.bin",
-  "notes": "TrackMeter35W v0.9 — ручка: на главном экране значки не касаются цифр"
+  "notes": "TrackMeter35W v0.91 — ручка: тележка находится и без роутера"
 }
